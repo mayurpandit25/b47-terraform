@@ -33,7 +33,7 @@ resource "aws_internet_gateway" "IGW" {
 }
 
 resource "aws_eip" "nat_eip" {
-    domain = vpc 
+    domain = "vpc"
     tags = {
         Name = "nat_eip"
     }
